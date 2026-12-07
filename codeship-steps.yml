@@ -1,0 +1,7 @@
+- name: pruebas_unitarias
+  service: api
+  command: npm test
+
+- name: verificacion_integral
+  service: api
+  command: node scripts/verificar.js
