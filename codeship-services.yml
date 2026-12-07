@@ -1,0 +1,21 @@
+api:
+  build:
+    image: grupo5-tareas-api
+    dockerfile: Dockerfile
+  links:
+    - db
+  environment:
+    PORT: 3000
+    DB_HOST: db
+    DB_PORT: 3306
+    DB_NAME: tareas_db
+    DB_USER: usuario_tareas
+    DB_PASSWORD: clave_tareas_local
+
+db:
+  image: mysql:8.4
+  environment:
+    MYSQL_ROOT_PASSWORD: root_local_password
+    MYSQL_DATABASE: tareas_db
+    MYSQL_USER: usuario_tareas
+    MYSQL_PASSWORD: clave_tareas_local
