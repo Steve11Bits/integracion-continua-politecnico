@@ -241,3 +241,9 @@ Cada captura debe tener numeración, título y una explicación propia del grupo
 - Docker. (s. f.). *Control startup and shutdown order in Compose*. https://docs.docker.com/compose/how-tos/startup-order/
 - GitHub. (s. f.). *Quickstart for repositories*. https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories
 - Oracle. (s. f.). *MySQL official Docker image*. https://hub.docker.com/_/mysql
+
+## Integración Continua (Entregas 2 y 3)
+
+- **Jenkins (`Jenkinsfile`):** Pipeline de 4 etapas en Windows (checkout, pruebas unitarias con `npm test`, despliegue con Docker Compose y verificación integral CRUD).
+- **Travis CI (`.travis.yml`):** Configuración para Node.js 20 que instala dependencias con `npm ci` y ejecuta `npm test` al sincronizar con GitHub Apps.
+- **Codeship (`codeship-services.yml` y `codeship-steps.yml`):** Definición declarativa de contenedores (`api` y `db`) y pasos de validación para CI/CD basado en Docker.
